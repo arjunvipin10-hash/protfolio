@@ -4,6 +4,10 @@
 
 'use strict';
 
+// ── VERCEL WEB ANALYTICS ────────────────────────────
+import { inject } from '@vercel/analytics';
+inject();
+
 // ── 1. CURSOR GLOW ──────────────────────────────────
 (function initCursor() {
   const glow = document.getElementById('cursorGlow');
@@ -214,7 +218,7 @@
   setTimeout(type, 600);
 })();
 
-// ── 5. SCROLL REVEAL ─────────────────────────────────
+// ── 5. SCROLL REVEAL ──────────��──────────────────────
 (function initReveal() {
   const els = document.querySelectorAll('[data-reveal]');
   const observer = new IntersectionObserver(entries => {
