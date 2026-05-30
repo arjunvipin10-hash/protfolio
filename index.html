@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arjun V – QA Engineer</title>
+  <meta name="description" content="Portfolio of Arjun V – Results-driven Quality Assurance Engineer specializing in manual and automated testing, Playwright, Selenium, and AI-integrated QA protocols." />
+  <meta name="keywords" content="QA Engineer, Software Testing, Playwright, Selenium, Automation Testing, Arjun V, Kochi" />
+  <meta property="og:title" content="Arjun V – QA Engineer Portfolio" />
+  <meta property="og:description" content="Results-driven QA Engineer with expertise in manual and automated testing, Playwright, Selenium, and AI-integrated protocols." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── CURSOR GLOW ── -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ── NAV ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">AV<span class="dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about"      class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects"   class="nav-link">Projects</a></li>
+        <li><a href="#skills"     class="nav-link">Skills</a></li>
+        <li><a href="#contact"    class="nav-link">Contact</a></li>
+      </ul>
+      <a href="mailto:arjunvipin0987@gmail.com" class="nav-cta" id="navCta">Hire Me</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-eyebrow"><span class="badge-dot"></span>Available for opportunities</p>
+      <h1 class="hero-name">Arjun<span class="hero-accent"> V</span></h1>
+      <div class="hero-role-wrap">
+        <span class="hero-role-static">Quality Assurance</span>
+        <span class="hero-role-type" id="heroType"></span>
+      </div>
+      <p class="hero-desc">
+        Ensuring software excellence through rigorous manual &amp; automated testing across 
+        full development lifecycles — from SaaS platforms to AI-integrated systems.
+      </p>
+      <div class="hero-actions">
+        <a href="#experience" class="btn btn-primary" id="heroViewWork">View My Work</a>
+        <a href="#contact"    class="btn btn-ghost"   id="heroContact">Get In Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat" id="stat1">
+          <span class="stat-num">0%</span>
+          <span class="stat-label">Critical Post-Release Defects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat" id="stat2">
+          <span class="stat-num">30%</span>
+          <span class="stat-label">Reduction in Manual Regression</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat" id="stat3">
+          <span class="stat-num">99.9%</span>
+          <span class="stat-label">System Uptime Achieved</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator" id="heroScroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-label">About Me</div>
+      <div class="about-grid">
+        <div class="about-visual" data-reveal>
+          <div class="avatar-ring">
+            <div class="avatar-inner">
+              <span class="avatar-initials">AV</span>
+            </div>
+            <svg class="avatar-orbit" viewBox="0 0 200 200">
+              <circle cx="100" cy="100" r="90" fill="none" stroke="url(#orbitGrad)" stroke-width="1.5" stroke-dasharray="4 6"/>
+              <defs>
+                <linearGradient id="orbitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#6366f1"/>
+                  <stop offset="100%" stop-color="#06b6d4"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <div class="orbit-dot" id="orbitDot"></div>
+          </div>
+          <div class="about-badges">
+            <div class="about-badge" data-delay="0">
+              <span class="ab-icon">🎯</span>
+              <span>QA Engineer</span>
+            </div>
+            <div class="about-badge" data-delay="200">
+              <span class="ab-icon">🤖</span>
+              <span>AI Testing</span>
+            </div>
+            <div class="about-badge" data-delay="400">
+              <span class="ab-icon">⚡</span>
+              <span>Automation</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text" data-reveal>
+          <h2 class="section-title">Crafting Quality at <span class="gradient-text">Every Layer</span></h2>
+          <p class="about-para">
+            I'm a results-driven <strong>Quality Assurance Engineer</strong> based in Kochi, Kerala, with 
+            comprehensive expertise in manual and automated testing methodologies. I ensure software integrity 
+            across full development lifecycles by executing rigorous UI and API layer testing.
+          </p>
+          <p class="about-para">
+            Currently at <strong>Sapaad Pte Ltd.</strong>, I validate high-traffic SaaS platforms and 
+            pioneer QA protocols for AI integrations — including testing <strong>Model Context Protocol (MCP)</strong> 
+            implementations that enhance contextual AI understanding in live restaurant operations.
+          </p>
+          <div class="about-info-grid">
+            <div class="info-item">
+              <span class="info-label">Location</span>
+              <span class="info-value">📍 Kochi, Kerala</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Education</span>
+              <span class="info-value">🎓 B.Tech CSE, KTU</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Experience</span>
+              <span class="info-value">💼 1+ Years QA</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Status</span>
+              <span class="info-value pulse-green">🟢 Open to Work</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section class="section experience-section" id="experience">
+    <div class="container">
+      <div class="section-label">Career</div>
+      <h2 class="section-title center-title">Professional <span class="gradient-text">Experience</span></h2>
+      <div class="timeline">
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-marker">
+            <div class="tl-dot active"></div>
+            <div class="tl-line"></div>
+          </div>
+          <div class="timeline-card glass-card">
+            <div class="tc-header">
+              <div class="tc-company-info">
+                <div class="tc-logo">S</div>
+                <div>
+                  <h3 class="tc-role">Junior Quality Assurance Engineer</h3>
+                  <p class="tc-company">Sapaad Pte Ltd. · Kochi, Kerala</p>
+                </div>
+              </div>
+              <span class="tc-date">Feb 2025 – Present</span>
+            </div>
+            <div class="tc-tag-row">
+              <span class="tc-tag current">Current</span>
+              <span class="tc-tag">SaaS</span>
+              <span class="tc-tag">AI Testing</span>
+              <span class="tc-tag">POS</span>
+            </div>
+            <ul class="tc-bullets">
+              <li>Validated high-traffic SaaS platforms, achieving <strong>zero critical post-release defects</strong>, by orchestrating end-to-end testing across core POS modules including Walk-in, Dine-in, CRM, and Online Ordering.</li>
+              <li>Pioneered QA protocols for AI integrations by testing <strong>Model Context Protocol (MCP)</strong> implementations, significantly enhancing contextual AI understanding in live restaurant operations.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-reveal>
+          <div class="timeline-marker">
+            <div class="tl-dot"></div>
+            <div class="tl-line short"></div>
+          </div>
+          <div class="timeline-card glass-card">
+            <div class="tc-header">
+              <div class="tc-company-info">
+                <div class="tc-logo">L</div>
+                <div>
+                  <h3 class="tc-role">Software QA Engineer Intern</h3>
+                  <p class="tc-company">Luminar Technolab · Kochi, Kerala</p>
+                </div>
+              </div>
+              <span class="tc-date">Aug 2024 – Jan 2025</span>
+            </div>
+            <div class="tc-tag-row">
+              <span class="tc-tag">Selenium</span>
+              <span class="tc-tag">Jira</span>
+              <span class="tc-tag">Postman</span>
+              <span class="tc-tag">JMeter</span>
+            </div>
+            <ul class="tc-bullets">
+              <li>Architected robust automation scripts using <strong>Selenium WebDriver</strong>, minimizing manual regression cycles by <strong>30%</strong>.</li>
+              <li>Accelerated defect resolution timelines by <strong>25%</strong>, consistently stabilizing deployments, by identifying and triaging critical issues via Jira alongside cross-functional teams.</li>
+              <li>Ensured <strong>99.9% system uptime</strong> under load by conducting exhaustive performance and API validations via Postman and JMeter.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-label">Work</div>
+      <h2 class="section-title center-title">Featured <span class="gradient-text">Projects</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card glass-card" data-reveal id="proj1">
+          <div class="proj-header">
+            <div class="proj-icon">🏥</div>
+            <div class="proj-links">
+              <span class="proj-link-icon" title="QA Project">⚙️</span>
+            </div>
+          </div>
+          <h3 class="proj-title">Karunya Institute of Medical Science</h3>
+          <p class="proj-role">Quality Analyst · Web App QA</p>
+          <p class="proj-desc">
+            Delivered comprehensive end-to-end QA for a medical science institute's web application, 
+            securing 100% test coverage for core workflows and ensuring reliable navigation 
+            and form data integrity.
+          </p>
+          <ul class="proj-achievements">
+            <li><span class="ach-icon">✅</span> 100% Test Coverage for Core Workflows</li>
+            <li><span class="ach-icon">🐛</span> 100% Critical Bug Resolution Pre-Release</li>
+            <li><span class="ach-icon">🔒</span> Cross-Layer Validation & Defect Reporting</li>
+          </ul>
+          <div class="proj-tags">
+            <span class="proj-tag">UI/UX Testing</span>
+            <span class="proj-tag">E2E Testing</span>
+            <span class="proj-tag">Defect Tracking</span>
+          </div>
+        </div>
+
+        <div class="project-card glass-card featured" data-reveal id="proj2">
+          <div class="proj-featured-badge">Featured</div>
+          <div class="proj-header">
+            <div class="proj-icon">🛡️</div>
+            <div class="proj-links">
+              <span class="proj-link-icon" title="Research Publication">📄</span>
+            </div>
+          </div>
+          <h3 class="proj-title">Phishing Detection using Machine Learning</h3>
+          <p class="proj-role">Software Engineer · Research Publication</p>
+          <p class="proj-desc">
+            Engineered a supervised machine learning detection system that dramatically improves 
+            threat detection accuracy by programmatically analyzing URLs and webpage metadata 
+            to identify malicious datasets.
+          </p>
+          <ul class="proj-achievements">
+            <li><span class="ach-icon">🤖</span> Supervised ML Detection System</li>
+            <li><span class="ach-icon">🔗</span> URL & Webpage Metadata Analysis</li>
+            <li><span class="ach-icon">📰</span> Published in IRJMETS Journal</li>
+          </ul>
+          <div class="proj-tags">
+            <span class="proj-tag">Machine Learning</span>
+            <span class="proj-tag">Cybersecurity</span>
+            <span class="proj-tag">Python</span>
+            <span class="proj-tag">Published</span>
+          </div>
+          <div class="proj-publication">
+            <span class="pub-icon">📖</span>
+            <span>"Defending Against Phishing Attacks Through ML Analysis" — IRJMETS</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-label">Expertise</div>
+      <h2 class="section-title center-title">Technical <span class="gradient-text">Skills</span></h2>
+      <div class="skills-grid">
+
+        <div class="skill-category glass-card" data-reveal>
+          <div class="sc-icon">🧪</div>
+          <h3 class="sc-title">Testing & Methodologies</h3>
+          <div class="skill-pills">
+            <span class="pill">Manual Testing</span>
+            <span class="pill">Automation Testing</span>
+            <span class="pill">Agile/Scrum</span>
+            <span class="pill">SDLC/STLC</span>
+            <span class="pill">API Testing</span>
+            <span class="pill">Regression Testing</span>
+            <span class="pill">Shift Left Approach</span>
+            <span class="pill">Defect Lifecycle</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" data-reveal>
+          <div class="sc-icon">⚙️</div>
+          <h3 class="sc-title">Frameworks & Architecture</h3>
+          <div class="skill-pills">
+            <span class="pill highlight">Playwright</span>
+            <span class="pill highlight">Selenium WebDriver</span>
+            <span class="pill">Selenium IDE</span>
+            <span class="pill">MCP</span>
+            <span class="pill">Java</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" data-reveal>
+          <div class="sc-icon">🛠️</div>
+          <h3 class="sc-title">Tools & Databases</h3>
+          <div class="skill-pills">
+            <span class="pill highlight">Jira</span>
+            <span class="pill highlight">Postman</span>
+            <span class="pill">JMeter</span>
+            <span class="pill">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" data-reveal>
+          <div class="sc-icon">🌐</div>
+          <h3 class="sc-title">Languages</h3>
+          <div class="skill-pills">
+            <span class="pill">English</span>
+            <span class="pill">Hindi</span>
+            <span class="pill">Malayalam</span>
+            <span class="pill">Tamil</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Certifications -->
+      <div class="certs-section" data-reveal>
+        <h3 class="certs-title">Certifications & Achievements</h3>
+        <div class="certs-grid">
+          <div class="cert-card glass-card">
+            <div class="cert-icon">🏅</div>
+            <div class="cert-info">
+              <h4 class="cert-name">NACTET Certified Software Test Engineer</h4>
+              <p class="cert-org">NACTET · Certified</p>
+            </div>
+          </div>
+          <div class="cert-card glass-card">
+            <div class="cert-icon">🔐</div>
+            <div class="cert-info">
+              <h4 class="cert-name">Certified Cyber Security Analyst</h4>
+              <p class="cert-org">Certified</p>
+            </div>
+          </div>
+          <div class="cert-card glass-card">
+            <div class="cert-icon">📰</div>
+            <div class="cert-info">
+              <h4 class="cert-name">Research Publication – IRJMETS</h4>
+              <p class="cert-org">"Defending Against Phishing Attacks Through ML Analysis"</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-label">Get In Touch</div>
+      <h2 class="section-title center-title">Let's <span class="gradient-text">Connect</span></h2>
+      <p class="contact-sub">I'm currently open to new QA opportunities. Whether you have a project, a question, or just want to say hi — my inbox is always open.</p>
+      <div class="contact-grid">
+        <div class="contact-cards" data-reveal>
+          <a href="mailto:arjunvipin0987@gmail.com" class="contact-card glass-card" id="contactEmail">
+            <div class="cc-icon email-icon">✉️</div>
+            <div class="cc-info">
+              <span class="cc-label">Email</span>
+              <span class="cc-value">arjunvipin0987@gmail.com</span>
+            </div>
+            <span class="cc-arrow">→</span>
+          </a>
+          <a href="tel:+918848503440" class="contact-card glass-card" id="contactPhone">
+            <div class="cc-icon phone-icon">📞</div>
+            <div class="cc-info">
+              <span class="cc-label">Phone</span>
+              <span class="cc-value">+91 8848503440</span>
+            </div>
+            <span class="cc-arrow">→</span>
+          </a>
+          <a href="https://linkedin.com/in/arjun-v" target="_blank" rel="noopener" class="contact-card glass-card" id="contactLinkedin">
+            <div class="cc-icon linkedin-icon">💼</div>
+            <div class="cc-info">
+              <span class="cc-label">LinkedIn</span>
+              <span class="cc-value">linkedin.com/in/Arjun V</span>
+            </div>
+            <span class="cc-arrow">→</span>
+          </a>
+          <div class="contact-card glass-card location-card">
+            <div class="cc-icon location-icon">📍</div>
+            <div class="cc-info">
+              <span class="cc-label">Location</span>
+              <span class="cc-value">Kochi, Kerala, India</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-cta-box glass-card" data-reveal>
+          <div class="cta-decoration"></div>
+          <h3 class="cta-heading">Ready to work together?</h3>
+          <p class="cta-text">I bring precision, reliability, and a passion for quality to every project. Let's build something that works flawlessly.</p>
+          <div class="cta-skills-row">
+            <span class="cta-skill">✅ Manual Testing</span>
+            <span class="cta-skill">🤖 Automation</span>
+            <span class="cta-skill">🔌 API Testing</span>
+            <span class="cta-skill">🧠 AI QA</span>
+          </div>
+          <a href="mailto:arjunvipin0987@gmail.com" class="btn btn-primary cta-btn" id="contactCta">Send Me a Message</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">AV<span class="dot">.</span></a>
+          <p class="footer-tagline">Quality Engineering · AI Testing · Automation</p>
+        </div>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <p class="footer-copy">© 2025 Arjun V · Kochi, Kerala</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
